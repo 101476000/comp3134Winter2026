@@ -1,0 +1,33 @@
+1.What is the definition of a server port?
+
+A server port is a communication endpoint used by a server to listen for and receive network requests. It works together with an IP address to identify a specific service or application running on a server, such as a web server or email server.
+
+2.What is a server port range?
+
+A server port range is the set of valid port numbers that can be used for network communication. Port numbers range from 0 to 65535 and are divided into well-known ports, registered ports, and dynamic/private ports.
+
+3.How many bits does the number above represent?
+
+The port number range (0–65535) is represented using 16 bits, because 16 bits can produce 65,536 different values.
+
+4.State 10 common server ports
+
+Port 20 – FTP (Data Transfer)
+
+Port 21 – FTP (Control)
+
+Port 22 – SSH
+
+Port 23 – Telnet
+
+Port 25 – SMTP
+
+Port 53 – DNS
+
+Port 80 – HTTP
+
+Port 110 – POP3
+
+Port 143 – IMAP
+
+Port 443 – HTTPS
