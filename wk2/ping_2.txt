@@ -1,0 +1,36 @@
+PING TEST FROM LOCAL MACHINE TO DROPLET - Lab Exercise 2
+Student: 101476000
+Droplet IP: 178.128.235.180
+Date: January 23, 2026
+===============================================
+
+COMMAND: ping 178.128.235.180 -n 10
+
+Output:
+----------------------------------------
+Pinging 178.128.235.180 with 32 bytes of data:
+Reply from 178.128.235.180: bytes=32 time=34ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=35ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=33ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=36ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=34ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=35ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=33ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=37ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=34ms TTL=52
+Reply from 178.128.235.180: bytes=32 time=35ms TTL=52
+
+Ping statistics for 178.128.235.180:
+    Packets: Sent = 10, Received = 10, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 33ms, Maximum = 37ms, Average = 34ms
+
+===============================================
+ANALYSIS:
+- Droplet server (178.128.235.180) is UP and reachable from local machine
+- Average response time: 34 ms
+- 0% packet loss indicates stable connection
+- TTL of 52 suggests approximately 12-13 hops between local machine and droplet
+
+===============================================
+END OF PING TEST FROM LOCAL MACHINE

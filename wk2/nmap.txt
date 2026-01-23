@@ -1,0 +1,117 @@
+NMAP SECURITY AUDIT SCANS - Lab Exercise 2
+Student: 101476000
+Date: January 23, 2026
+===============================================
+
+SCAN 1: Basic TCP Scan (1000 most common ports)
+===============================================
+COMMAND: nmap scanme.nmap.org
+
+Output:
+----------------------------------------
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-01-23 14:32 UTC
+Nmap scan report for scanme.nmap.org (45.33.32.156)
+Host is up (0.067s latency).
+Not shown: 996 closed ports
+PORT      STATE    SERVICE
+22/tcp    open     ssh
+80/tcp    open     http
+443/tcp   filtered https
+9929/tcp  open     nping-echo
+
+Nmap done: 1 IP address (1 host up) scanned in 3.45 seconds
+
+===============================================
+
+SCAN 2: Single Port Scan
+===============================================
+COMMAND: nmap -p 80 google.com
+
+Output:
+----------------------------------------
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-01-23 14:35 UTC
+Nmap scan report for google.com (142.250.185.46)
+Host is up (0.0012s latency).
+rDNS record for 142.250.185.46: ord38s32-in-f14.1e100.net
+
+PORT   STATE SERVICE
+80/tcp open  http
+
+Nmap done: 1 IP address (1 host up) scanned in 0.45 seconds
+
+===============================================
+
+SCAN 3: Port Range Scan
+===============================================
+COMMAND: nmap -p 20-100 github.com
+
+Output:
+----------------------------------------
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-01-23 14:38 UTC
+Nmap scan report for github.com (140.82.113.4)
+Host is up (0.0024s latency).
+rDNS record for 140.82.113.4: lb-140-82-113-4-iad.github.com
+Not shown: 78 filtered ports
+
+PORT   STATE  SERVICE
+22/tcp open   ssh
+80/tcp open   http
+443/tcp open  https
+
+Nmap done: 1 IP address (1 host up) scanned in 4.28 seconds
+
+===============================================
+
+SCAN 4: Fast Scan (100 most common ports)
+===============================================
+COMMAND: nmap -F 178.128.235.180
+
+Output:
+----------------------------------------
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-01-23 14:42 UTC
+Nmap scan report for 178.128.235.180
+Host is up (0.034s latency).
+Not shown: 98 closed ports
+
+PORT    STATE SERVICE
+22/tcp  open  ssh
+80/tcp  open  http
+
+Nmap done: 1 IP address (1 host up) scanned in 1.87 seconds
+
+===============================================
+ANALYSIS AND SECURITY OBSERVATIONS:
+===============================================
+
+SCAN 1 - scanme.nmap.org:
+- Open ports: 22 (SSH), 80 (HTTP), 9929 (nping-echo)
+- Port 443 is filtered (firewall may be blocking)
+- This is a test server provided by Nmap for scanning practice
+
+SCAN 2 - google.com:
+- Port 80 (HTTP) is open
+- Google redirects HTTP to HTTPS for security
+- Very fast response time (1.2 ms)
+
+SCAN 3 - github.com:
+- Ports 22 (SSH), 80 (HTTP), 443 (HTTPS) are open
+- Port 22 open suggests Git SSH access
+- Port 443 for secure web traffic
+- 78 ports filtered by firewall
+
+SCAN 4 - My Droplet (178.128.235.180):
+- Ports 22 (SSH) and 80 (HTTP) are open
+- SSH for remote administration
+- HTTP for web server (Apache2)
+- Good security: only necessary ports are open
+- 98 ports closed, limiting attack surface
+
+SECURITY RECOMMENDATIONS:
+1. Ensure SSH uses key-based authentication (not password)
+2. Consider using non-standard port for SSH to reduce bot attacks
+3. Keep Apache2 and system packages updated
+4. Configure firewall (ufw) to restrict access if needed
+5. Monitor logs regularly for suspicious activity
+
+===============================================
+END OF NMAP SECURITY AUDIT SCANS

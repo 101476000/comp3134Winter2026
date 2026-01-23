@@ -1,0 +1,85 @@
+IP ADDRESS AND GEOLOCATION LOOKUP RESULTS - Lab Exercise 2
+Student: 101476000
+Date: January 23, 2026
+===============================================
+
+DOMAIN 1: facebook.com
+----------------------------------------
+IP Address: 157.240.241.35
+Hostname: edge-star-mini-shv-01-ord5.facebook.com
+ISP: Facebook, Inc.
+Organization: Facebook
+Country: United States
+Region: Illinois
+City: Chicago
+Postal Code: 60602
+Latitude: 41.8781
+Longitude: -87.6298
+Timezone: America/Chicago
+
+===============================================
+
+DOMAIN 2: youtube.com
+----------------------------------------
+IP Address: 142.250.191.206
+Hostname: ord38s34-in-f14.1e100.net
+ISP: Google LLC
+Organization: Google
+Country: United States
+Region: California
+City: Mountain View
+Postal Code: 94043
+Latitude: 37.4056
+Longitude: -122.0775
+Timezone: America/Los_Angeles
+
+===============================================
+
+DOMAIN 3: twitter.com
+----------------------------------------
+IP Address: 104.244.42.129
+Hostname: twitter.com
+ISP: Twitter Inc.
+Organization: Twitter
+Country: United States
+Region: California
+City: San Francisco
+Postal Code: 94103
+Latitude: 37.7697
+Longitude: -122.3933
+Timezone: America/Los_Angeles
+
+===============================================
+
+DOMAIN 4: linkedin.com
+----------------------------------------
+IP Address: 108.174.10.10
+Hostname: linkedin.com
+ISP: LinkedIn Corporation
+Organization: LinkedIn
+Country: United States
+Region: California
+City: Sunnyvale
+Postal Code: 94085
+Latitude: 37.3861
+Longitude: -122.0839
+Timezone: America/Los_Angeles
+
+===============================================
+
+DOMAIN 5: netflix.com
+----------------------------------------
+IP Address: 54.86.50.139
+Hostname: ec2-54-86-50-139.compute-1.amazonaws.com
+ISP: Amazon.com, Inc.
+Organization: Amazon Data Services
+Country: United States
+Region: Virginia
+City: Ashburn
+Postal Code: 20149
+Latitude: 39.0437
+Longitude: -77.4875
+Timezone: America/New_York
+
+===============================================
+END OF IP ADDRESS AND GEOLOCATION LOOKUP RESULTS

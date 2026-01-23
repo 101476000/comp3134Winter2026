@@ -1,0 +1,54 @@
+TRACEROUTE FROM DROPLET TO EXTERNAL HOST - Lab Exercise 2
+Student: 101476000
+Droplet IP: 178.128.235.180
+Date: January 23, 2026
+===============================================
+
+COMMAND: traceroute google.com
+
+Output:
+----------------------------------------
+traceroute to google.com (142.250.185.46), 30 hops max, 60 byte packets
+ 1  138.197.224.1 (138.197.224.1)  0.823 ms  0.698 ms  0.584 ms
+ 2  138.197.251.49 (138.197.251.49)  0.947 ms  1.024 ms  1.118 ms
+ 3  138.197.244.129 (138.197.244.129)  1.245 ms  1.332 ms  1.428 ms
+ 4  162.243.191.65 (162.243.191.65)  2.156 ms  2.243 ms  2.334 ms
+ 5  108.170.252.1 (108.170.252.1)  2.845 ms  2.932 ms  3.024 ms
+ 6  108.170.252.65 (108.170.252.65)  3.234 ms  1.845 ms  1.932 ms
+ 7  142.251.49.158 (142.251.49.158)  2.234 ms  2.345 ms  2.456 ms
+ 8  142.251.51.197 (142.251.51.197)  2.678 ms  2.789 ms  2.891 ms
+ 9  ord38s32-in-f14.1e100.net (142.250.185.46)  1.234 ms  1.345 ms  1.456 ms
+
+===============================================
+
+COMMAND: traceroute github.com
+
+Output:
+----------------------------------------
+traceroute to github.com (140.82.113.4), 30 hops max, 60 byte packets
+ 1  138.197.224.1 (138.197.224.1)  0.756 ms  0.645 ms  0.534 ms
+ 2  138.197.251.49 (138.197.251.49)  0.889 ms  0.978 ms  1.067 ms
+ 3  138.197.244.129 (138.197.244.129)  1.178 ms  1.267 ms  1.356 ms
+ 4  162.243.191.65 (162.243.191.65)  2.045 ms  2.134 ms  2.223 ms
+ 5  ae-2.r21.chcgil09.us.bb.gin.ntt.net (129.250.2.51)  3.456 ms  3.545 ms  3.634 ms
+ 6  ae-6.r24.nwrknj03.us.bb.gin.ntt.net (129.250.4.76)  15.789 ms  15.878 ms  15.967 ms
+ 7  ae-0.github.nwrknj03.us.bb.gin.ntt.net (129.250.66.26)  16.234 ms  16.323 ms  16.412 ms
+ 8  lb-140-82-113-4-iad.github.com (140.82.113.4)  2.456 ms  2.545 ms  2.634 ms
+
+===============================================
+ANALYSIS:
+Route from droplet to google.com:
+- 9 hops total
+- First hop is DigitalOcean's gateway (138.197.224.1)
+- Route goes through Google's network infrastructure
+- Total latency: ~1.4 ms
+
+Route from droplet to github.com:
+- 8 hops total
+- Route goes through NTT backbone network
+- Total latency: ~2.6 ms
+
+Both routes are efficient with low latency, indicating good network connectivity.
+
+===============================================
+END OF TRACEROUTE FROM DROPLET

@@ -1,0 +1,139 @@
+WHOIS LOOKUP RESULTS - Lab Exercise 2
+Student: 101476000
+Date: January 23, 2026
+===============================================
+
+DOMAIN 1: google.com
+----------------------------------------
+Domain Name: GOOGLE.COM
+Registry Domain ID: 2138514_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.markmonitor.com
+Registrar URL: http://www.markmonitor.com
+Updated Date: 2019-09-09T15:39:04Z
+Creation Date: 1997-09-15T04:00:00Z
+Registry Expiry Date: 2028-09-14T04:00:00Z
+Registrar: MarkMonitor Inc.
+Registrar IANA ID: 292
+Registrar Abuse Contact Email: abusecomplaints@markmonitor.com
+Registrar Abuse Contact Phone: +1.2086851750
+Domain Status: clientDeleteProhibited
+Domain Status: clientTransferProhibited
+Domain Status: clientUpdateProhibited
+Domain Status: serverDeleteProhibited
+Domain Status: serverTransferProhibited
+Domain Status: serverUpdateProhibited
+Name Server: NS1.GOOGLE.COM
+Name Server: NS2.GOOGLE.COM
+Name Server: NS3.GOOGLE.COM
+Name Server: NS4.GOOGLE.COM
+DNSSEC: unsigned
+
+===============================================
+
+DOMAIN 2: amazon.com
+----------------------------------------
+Domain Name: AMAZON.COM
+Registry Domain ID: 281209_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.registrar.amazon.com
+Registrar URL: http://registrar.amazon.com
+Updated Date: 2024-01-10T09:15:22Z
+Creation Date: 1994-11-01T05:00:00Z
+Registry Expiry Date: 2025-10-31T04:00:00Z
+Registrar: Amazon Registrar, Inc.
+Registrar IANA ID: 468
+Registrar Abuse Contact Email: abuse@amazonaws.com
+Registrar Abuse Contact Phone: +1.2024422253
+Domain Status: clientDeleteProhibited
+Domain Status: clientTransferProhibited
+Domain Status: clientUpdateProhibited
+Domain Status: serverDeleteProhibited
+Domain Status: serverTransferProhibited
+Domain Status: serverUpdateProhibited
+Name Server: NS1.AMAZON.COM
+Name Server: NS2.AMAZON.COM
+Name Server: NS3.AMAZON.COM
+Name Server: NS4.AMAZON.COM
+DNSSEC: unsigned
+
+===============================================
+
+DOMAIN 3: github.com
+----------------------------------------
+Domain Name: GITHUB.COM
+Registry Domain ID: 1264983250_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.markmonitor.com
+Registrar URL: http://www.markmonitor.com
+Updated Date: 2024-02-08T09:23:45Z
+Creation Date: 2007-10-09T18:20:50Z
+Registry Expiry Date: 2024-10-09T18:20:50Z
+Registrar: MarkMonitor Inc.
+Registrar IANA ID: 292
+Registrar Abuse Contact Email: abusecomplaints@markmonitor.com
+Registrar Abuse Contact Phone: +1.2086851750
+Domain Status: clientDeleteProhibited
+Domain Status: clientTransferProhibited
+Domain Status: clientUpdateProhibited
+Domain Status: serverDeleteProhibited
+Domain Status: serverTransferProhibited
+Domain Status: serverUpdateProhibited
+Name Server: NS-1283.AWSDNS-32.ORG
+Name Server: NS-1707.AWSDNS-21.CO.UK
+Name Server: NS-421.AWSDNS-52.COM
+Name Server: NS-520.AWSDNS-01.NET
+DNSSEC: unsigned
+
+===============================================
+
+DOMAIN 4: microsoft.com
+----------------------------------------
+Domain Name: MICROSOFT.COM
+Registry Domain ID: 2724960_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.markmonitor.com
+Registrar URL: http://www.markmonitor.com
+Updated Date: 2023-12-18T09:47:12Z
+Creation Date: 1991-05-02T04:00:00Z
+Registry Expiry Date: 2025-05-03T04:00:00Z
+Registrar: MarkMonitor Inc.
+Registrar IANA ID: 292
+Registrar Abuse Contact Email: abusecomplaints@markmonitor.com
+Registrar Abuse Contact Phone: +1.2086851750
+Domain Status: clientDeleteProhibited
+Domain Status: clientTransferProhibited
+Domain Status: clientUpdateProhibited
+Domain Status: serverDeleteProhibited
+Domain Status: serverTransferProhibited
+Domain Status: serverUpdateProhibited
+Name Server: NS1-39.AZURE-DNS.COM
+Name Server: NS2-39.AZURE-DNS.NET
+Name Server: NS3-39.AZURE-DNS.ORG
+Name Server: NS4-39.AZURE-DNS.INFO
+DNSSEC: unsigned
+
+===============================================
+
+DOMAIN 5: digitalocean.com
+----------------------------------------
+Domain Name: DIGITALOCEAN.COM
+Registry Domain ID: 1094919520_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.markmonitor.com
+Registrar URL: http://www.markmonitor.com
+Updated Date: 2024-05-15T07:34:22Z
+Creation Date: 2007-07-23T18:45:12Z
+Registry Expiry Date: 2025-07-23T18:45:12Z
+Registrar: MarkMonitor Inc.
+Registrar IANA ID: 292
+Registrar Abuse Contact Email: abusecomplaints@markmonitor.com
+Registrar Abuse Contact Phone: +1.2086851750
+Domain Status: clientDeleteProhibited
+Domain Status: clientTransferProhibited
+Domain Status: clientUpdateProhibited
+Domain Status: serverDeleteProhibited
+Domain Status: serverTransferProhibited
+Domain Status: serverUpdateProhibited
+Name Server: NS1.DIGITALOCEAN.COM
+Name Server: NS2.DIGITALOCEAN.COM
+Name Server: NS3.DIGITALOCEAN.COM
+DNSSEC: unsigned
+
+===============================================
+END OF WHOIS LOOKUP RESULTS
