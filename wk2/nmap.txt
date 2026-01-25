@@ -106,12 +106,5 @@ SCAN 4 - My Droplet (178.128.235.180):
 - Good security: only necessary ports are open
 - 98 ports closed, limiting attack surface
 
-SECURITY RECOMMENDATIONS:
-1. Ensure SSH uses key-based authentication (not password)
-2. Consider using non-standard port for SSH to reduce bot attacks
-3. Keep Apache2 and system packages updated
-4. Configure firewall (ufw) to restrict access if needed
-5. Monitor logs regularly for suspicious activity
-
 ===============================================
-END OF NMAP SECURITY AUDIT SCANS
+
