@@ -1,18 +1,23 @@
 LabEx6 - Step H
 Student ID: 101476000
 Student Name: Carlos Figuera
-Target: http://147.182.144.203/accounts.php
 
-Observation:
-The page source contains HTML comments with sample account rows inside the table body. Those rows
-are hidden from the rendered page, but they are still sent to the browser and can be read through
-View Source or developer tools.
+Directory traversal mitigation notes:
 
-Why this matters:
-HTML comments are not a secure place to keep internal notes or sample records. Any visitor can
-retrieve them from the response body.
+1. Normalize and restrict paths:
+Only allow user input to resolve to directories that are explicitly approved by the application.
+Reject relative path segments such as `../` and encoded traversal attempts before any filesystem
+operation is performed.
 
-Safer approach:
-- Remove sensitive comments entirely from production output.
-- If developers need internal notes, keep them in server-side code comments or source control,
-  not in HTML delivered to the client.
+2. Validate before using `scandir()`:
+The application should check whether the target directory exists and whether it is still inside the
+expected base folder before calling directory functions. This avoids both warning leakage and
+unexpected traversal results.
+
+3. Encode or suppress production errors:
+Verbose PHP warnings revealed `/var/www/html/directory_traversal_part1.php` and line numbers.
+Production systems should log those details server-side instead of showing them to the browser.
+
+4. Prefer allowlists over blacklists:
+Blocking a few dangerous patterns is fragile. A small allowlist of known-safe folders is a more
+reliable way to prevent traversal and obfuscated path payloads.

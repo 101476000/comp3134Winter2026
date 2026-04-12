@@ -1,0 +1,18 @@
+LabEx6 - Step E
+Student ID: 101476000
+Student Name: Carlos Figuera
+Target: http://147.182.144.203/accounts.php
+
+Observation:
+The page source contains HTML comments with example account rows inside the table body. Those rows
+are not visible in the rendered table, but they are still delivered to the browser as part of the
+response and can be recovered through View Source or browser developer tools.
+
+Why this matters:
+HTML comments should not be treated as a secure place for internal data. Anything shipped to the
+client can be read by visitors, including comments, hidden inputs, and disabled UI fragments.
+
+Recommended mitigation:
+- Remove sensitive notes and sample records from production HTML.
+- Keep internal comments on the server side or in source control only.
+- Review templates for hidden client-side disclosures before deployment.

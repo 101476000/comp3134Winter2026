@@ -1,0 +1,19 @@
+Command used: tcpdump -w all_traffic_live.pcap -i eth0 -c 20 icmp
+
+File details:
+-rw-r--r--    1 root     root        2.3K Apr 12 21:45 all_traffic_live.pcap
+
+Packet preview:
+reading from file all_traffic_live.pcap, link-type EN10MB (Ethernet), snapshot length 262144
+21:44:58.954054 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 17, seq 2, length 64
+21:44:58.962071 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 17, seq 2, length 64
+21:44:59.955325 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 17, seq 3, length 64
+21:44:59.964250 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 17, seq 3, length 64
+21:45:00.956501 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 17, seq 4, length 64
+21:45:00.964010 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 17, seq 4, length 64
+21:45:01.958255 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 17, seq 5, length 64
+21:45:01.965982 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 17, seq 5, length 64
+21:45:02.960144 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 17, seq 6, length 64
+21:45:02.968003 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 17, seq 6, length 64
+21:45:03.962355 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 17, seq 7, length 64
+21:45:03.974826 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 17, seq 7, length 64

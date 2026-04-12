@@ -1,0 +1,11 @@
+reading from file tcpdump_step_6.pcap, link-type EN10MB (Ethernet), snapshot length 262144
+21:43:09.512444 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 83, seq 1, length 64
+21:43:09.522500 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 83, seq 1, length 64
+21:43:10.297127 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 65, seq 2, length 64
+21:43:10.304414 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 65, seq 2, length 64
+21:43:10.512283 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 83, seq 2, length 64
+21:43:10.520613 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 83, seq 2, length 64
+21:43:11.298788 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 65, seq 3, length 64
+21:43:11.308179 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 65, seq 3, length 64
+21:43:11.513826 IP 172.17.9.91 > 147.182.144.203: ICMP echo request, id 83, seq 3, length 64
+21:43:11.522050 IP 147.182.144.203 > 172.17.9.91: ICMP echo reply, id 83, seq 3, length 64

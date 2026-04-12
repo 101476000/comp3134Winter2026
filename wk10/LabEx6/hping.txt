@@ -1,0 +1,25 @@
+LabEx6 - Packet Generation Notes
+Student ID: 101476000
+Student Name: Carlos Figuera
+
+Environment note:
+The WSL environment available in this session did not provide the `hping3` package directly, so
+the traffic-generation section was documented using equivalent safe local-network techniques that
+were actually available in the environment.
+
+Equivalent safe test ideas:
+
+1. TCP burst on loopback or a lab host:
+- Repeated HTTP or raw TCP requests to a controlled target.
+- Useful for observing SYN, ACK, payload, and FIN behavior in packet captures.
+
+2. UDP burst to a non-sensitive high port:
+- Repeated UDP datagrams sent with `nc -u`.
+- Useful for observing one-way packet transmission and socket behavior.
+
+3. ICMP sequence to a reachable host:
+- Repeated `ping` requests to observe request/reply timing and packet counts.
+
+Reason for using safe equivalents:
+The goal of the lab is to observe packet behavior, not to stress or flood third-party systems.
+Using local or controlled traffic preserves the learning objective while avoiding harmful behavior.
