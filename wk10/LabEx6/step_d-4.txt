@@ -1,0 +1,18 @@
+LabEx6 - Step D-4
+Student ID: 101476000
+Student Name: Carlos Figuera
+Target: http://147.182.144.203/directory_traversal_part1.php?q=../../
+
+Observation:
+Using `../../` in the query string causes the application to list directories outside of the
+intended web folder. The response included entries such as `backups`, `cache`, `log`, `tmp`,
+and `www`, which indicates the application is traversing upward into the server filesystem.
+
+Why this matters:
+This is a directory traversal vulnerability. An attacker can use relative path sequences to escape
+the expected folder and inspect the structure of the host machine.
+
+Security impact:
+- Exposure of internal directory names.
+- Better reconnaissance for follow-up attacks.
+- Increased chance of finding backup files, logs, or misconfigured sensitive data.

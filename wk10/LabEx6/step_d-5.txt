@@ -1,0 +1,19 @@
+LabEx6 - Step D-5
+Student ID: 101476000
+Student Name: Carlos Figuera
+Target: http://147.182.144.203/directory_traversal_part2.php?q=%2e%2e%2f
+
+Observation:
+At the time of testing, `directory_traversal_part2.php` did not allow the encoded traversal
+payload to escape the intended path. The page responded with `Invalid path or file not found`
+instead of returning a parent directory listing.
+
+Why this matters:
+This suggests the second page has at least some input handling or path restriction in place.
+Even so, the result should still be treated as a security test case because encoded traversal
+payloads are a common way to bypass weak filters.
+
+What should still be reviewed:
+- Whether deeper encodings or double-encoding are normalized before validation.
+- Whether path resolution happens before or after any security check.
+- Whether the app uses an allowlist instead of only denying obvious patterns.

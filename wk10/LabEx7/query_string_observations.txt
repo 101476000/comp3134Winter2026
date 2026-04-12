@@ -1,0 +1,24 @@
+LabEx7 - Query String Observations
+Student ID: 101476000
+Student Name: Carlos Figuera
+
+Tested pages:
+- http://147.182.144.203/vul_xss_reflected.php
+- http://147.182.144.203/vul_xss_dom.php
+
+1. Normal text in the query string:
+When `vul_xss_reflected.php?q=cybersecurity` is requested, the page prints `cybersecurity`
+back into the response. That confirms the parameter is reflected to the user.
+
+2. Script payload in the reflected page:
+When `vul_xss_reflected.php?q=<script>alert(1)</script>` is requested, the page returns the
+script tag unescaped in the HTML response. In a browser, that behavior can lead to reflected XSS.
+
+3. Script payload in the DOM-style page:
+When `vul_xss_dom.php?q=<script>alert(1)</script>` is requested, the raw payload appears inside
+the `value` attribute of the input field. That still represents unsafe handling of user input,
+because the application is inserting attacker-controlled text into the HTML without proper encoding.
+
+4. Security conclusion:
+Both pages show unsafe trust in query-string input. User-controlled values should be encoded for
+their output context and validated before use.

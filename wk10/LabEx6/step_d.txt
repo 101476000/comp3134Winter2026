@@ -1,0 +1,23 @@
+LabEx6 - Step D
+Student ID: 101476000
+Student Name: Carlos Figuera
+Target: http://147.182.144.203/directory_traversal_part1.php?q=hello
+
+Observation:
+When the `q` parameter is set to `hello`, the page returns PHP warnings from `scandir()`
+because the application tries to open a directory that does not exist.
+
+What is visible on the page:
+- A warning that `scandir(hello)` failed.
+- The full server-side file path `/var/www/html/directory_traversal_part1.php`.
+- The line number where the warning happened.
+
+Why this matters:
+This is an information disclosure issue. Even before a traversal attack succeeds, the page leaks
+the internal path of the application and confirms that user input is being passed directly into
+filesystem logic.
+
+Suggested mitigation:
+- Validate the input against an allowlist of expected directories.
+- Check for existence before calling `scandir()`.
+- Disable verbose error display in production.

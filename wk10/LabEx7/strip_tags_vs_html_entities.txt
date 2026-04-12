@@ -1,0 +1,16 @@
+LabEx7 - strip_tags vs htmlspecialchars
+Student ID: 101476000
+Student Name: Carlos Figuera
+
+`strip_tags()`:
+This function removes HTML and script tags from the input. It can be useful for basic cleanup, but
+it is not enough by itself for every security context because it changes the original content and
+does not solve every output-encoding problem.
+
+`htmlspecialchars()`:
+This function converts special characters such as `<`, `>`, `&`, and quotes into safe HTML
+entities. That lets the browser display the text without interpreting it as executable markup.
+
+Practical difference:
+If the goal is to safely show user input in an HTML page, `htmlspecialchars()` is usually the more
+appropriate defense because it preserves the text while neutralizing markup behavior.
